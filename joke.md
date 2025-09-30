@@ -1,0 +1,2 @@
+A (not so funny) joke about dinosaurs:
+> Two dinosaurs were walking among towering ferns and distant volcanoes that puffed smoke. The sky carried a strange glow, as if something were burning in the atmosphere. One of them stopped, lifted its head, and simply said: ROAR.
